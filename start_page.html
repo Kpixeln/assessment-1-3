@@ -27,6 +27,8 @@
 
       body {
   background-color: var(--c-background-color);
+    max-width: 800px;
+  margin: 0 auto;
 }
 
 header,
@@ -74,10 +76,29 @@ aside {
 
 aside a {
   color: var(--c-red);
+  flex: 1;
 }
 
 aside a:hover {
   color: var(--c-blue);
+}
+
+article h1,
+article h2,
+article h3,
+article h4,
+article h5,
+article h6 {
+  padding-top: 50px;
+}
+main {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+article {
+  flex: 3;
 }
     </style>
 
